@@ -1,0 +1,22 @@
+{
+    "data": [
+        {
+            "mal_id": 1,
+            "title": "Zeta",
+            "chapters": null,
+            "score": 9.5
+        },
+        {
+            "mal_id": 2,
+            "title": "Alpha",
+            "chapters": 120,
+            "score": 9.5
+        },
+        {
+            "mal_id": 3,
+            "title": "Beta",
+            "chapters": 50,
+            "score": 8.0
+        }
+    ]
+}
