@@ -71,7 +71,7 @@ void Application::afficherMenu() const
     cout << "5. Consulter les details\n";
     cout << "6. Ajouter / modifier / supprimer\n";
     cout << "7. Filtrer par score minimal\n";
-    cout << "9. Parametres\n";
+    cout << "8. Parametres\n";
     cout << "0. Quitter\n";
     cout << "================================\n";
     cout << "Votre choix : ";
@@ -490,7 +490,7 @@ void Application::traiterChoixUtilisateur(int choix)
             filtrerScore();
             break;
 
-        case 9:
+        case 8:
             menuParametres();
             break;
 
